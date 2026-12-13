@@ -1,0 +1,159 @@
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  font-family: Arial, sans-serif;
+  touch-action: none;
+}
+
+body {
+  position: fixed;
+  inset: 0;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+#hud {
+  position: absolute;
+  top: 12px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.info {
+  color: white;
+  background: #17212ddd;
+  padding: 11px 15px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+#lookArea {
+  position: absolute;
+  top: 75px;
+  right: 0;
+  width: 62%;
+  height: calc(100% - 190px);
+  z-index: 2;
+  touch-action: none;
+}
+
+/* MOBILE GAME CONTROLS */
+#controls {
+  position: fixed;
+  bottom: 28px;
+  left: 20px;
+  right: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  z-index: 50;
+  pointer-events: none;
+}
+
+#joystick {
+  width: 125px;
+  height: 125px;
+  border-radius: 50%;
+  background: #17212d99;
+  border: 3px solid #ffffff88;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+  touch-action: none;
+}
+
+#joystickKnob {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #ffffffbb;
+  border: 3px solid white;
+}
+
+#rightControls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  pointer-events: auto;
+}
+
+#run {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  font-size: 28px;
+  background: #17212ddd;
+  color: white;
+  border: 2px solid white;
+  touch-action: none;
+}
+
+button:active {
+  background: #397baf;
+}
+
+#message {
+  position: absolute;
+  bottom: 115px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111c;
+  color: white;
+  padding: 9px 15px;
+  border-radius: 9px;
+  font-size: 13px;
+  white-space: nowrap;
+  z-index: 5;
+  pointer-events: none;
+}
+#accountScreen {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: #151b27;
+  color: white;
+  z-index: 9999;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+#accountScreen input {
+  width: 90%;
+  max-width: 350px;
+  padding: 14px;
+  font-size: 17px;
+  border-radius: 8px;
+}
+
+#accountScreen button {
+  padding: 12px 20px;
+  font-size: 18px;
+  border-radius: 10px;
+}
