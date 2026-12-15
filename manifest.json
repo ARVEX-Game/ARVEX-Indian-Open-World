@@ -1,6 +1,7 @@
 {
   "name": "ARVEX - Indian Open World",
   "short_name": "ARVEX",
+  "description": "ARVEX is a realistic 3D open-world game set in India. Explore villages and cities, drive vehicles, and complete exciting missions.",
   "start_url": "./index.html",
   "display": "fullscreen",
   "orientation": "landscape",
