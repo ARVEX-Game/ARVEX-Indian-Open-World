@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.arvex_game.twa",
+      "sha256_cert_fingerprints": [
+        "4F:A9:3F:93:68:36:1D:2C:3E:90:AF:02:E4:EC:68:93:AD:27:FD:E5:F9:F0:74:3C:6B:A7:06:44:BA:C3:3A:1B"
+      ]
+    }
+  }
+]
